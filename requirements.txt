@@ -1,0 +1,24 @@
+# requirements.txt
+# Dependencies for Quantum Neural Horror
+
+# Core dependencies
+numpy>=1.21.0
+matplotlib>=3.4.0
+
+# Optional but recommended
+jupyter>=1.0.0  # For interactive notebooks
+ipython>=7.0.0  # Better REPL experience
+
+# Development dependencies (optional)
+pytest>=6.0.0  # For testing (if you're brave enough)
+black>=21.0  # Code formatting
+flake8>=3.9.0  # Linting (will complain about everything)
+
+# ==============================================================================
+# Installation:
+#   pip install -r requirements.txt
+#
+# Minimal installation (just run the damn thing):
+#   pip install numpy matplotlib
+#
+# ==============================================================================
