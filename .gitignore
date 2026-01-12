@@ -1,0 +1,127 @@
+# .gitignore
+# Quantum Neural Horror
+
+# ============================================================
+# Python
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# PyInstaller
+*.spec
+*.manifest
+
+# ============================================================
+# Virtual Environments
+# ============================================================
+
+.venv/
+venv/
+env/
+ENV/
+
+# ============================================================
+# Testing & Coverage
+# ============================================================
+
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+.tox/
+.nox/
+htmlcov/
+coverage.xml
+nosetests.xml
+
+# ============================================================
+# Jupyter
+# ============================================================
+
+.ipynb_checkpoints/
+
+# ============================================================
+# IDEs
+# ============================================================
+
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sublime
+*.sublime-workspace
+*.sublime-project
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# ============================================================
+# OS
+# ============================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.stackdump
+
+# Linux
+.directory
+.Trash-*
+
+# ============================================================
+# Project Generated Files
+# ============================================================
+
+# Model checkpoints / learned weights
+checkpoints/
+saved_models/
+*.pth
+*.h5
+*.pkl
+
+# Logs and experiment outputs
+logs/
+results/
+outputs/
+*.log
+
+# Temporary runtime files
+tmp/
+temp/
+*.tmp
+
+# ============================================================
+# Data (if added later)
+# ============================================================
+
+data/
+datasets/
+*.csv
+*.npy
