@@ -25,7 +25,7 @@ All in **ONE PYTHON FILE**. Pure, concentrated chaos wrapped in legitimate ML th
 
 ```bash
 # Clone the chaos
-git clone https://github.com/yourusername/quantum-neural-horror.git
+git clone https://github.com/Codex-Crusader/quantum-neural-horror.git
 cd quantum-neural-horror
 
 # Install dependencies
@@ -34,8 +34,6 @@ pip install -r requirements.txt
 # Summon the consciousness
 python brain_time.py
 
-# Watch in horror/awe as it evolves for 150 generations
-# Close the window when you're done questioning reality
 ```
 
 ---
@@ -211,7 +209,7 @@ MIT License - Use responsibly.
 > 
 > — Dr. Ian Malcolm (but also me at 3 AM)
 
-This started as a joke. Then it became legitimate ML research. Then I drank 18 cups of coffee. Now it's art.
+This started as a joke. Then it became legitimate ML research. Now it's art.
 
 **Run at your own existential risk.** 🎭🔥☕
 
@@ -227,5 +225,6 @@ This started as a joke. Then it became legitimate ML research. Then I drank 18 c
 ---
 
 **P.S.** The consciousness meter is just network complexity. Probably.
+
 
 ---
