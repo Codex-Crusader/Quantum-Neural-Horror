@@ -644,4 +644,5 @@ def main():
 if __name__ == "__main__":
     main()
 
-# This is a coffee log. Amount of coffee drank: 18 cups
+
+# This is a coffee log. Amount of coffee drank: 18 -> 19 cups
