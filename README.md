@@ -68,7 +68,7 @@ python brain_time.py
 
 ```
 quantum-neural-horror/
-├── fractal_torch.py           # Main code
+├── brain_time.py           # Main code
 ├── requirements.txt           # Dependencies
 ├── README.md                  # You are here
 ├── .gitignore                 # Ignore the mess
@@ -228,3 +228,4 @@ This started as a joke. Then it became legitimate ML research. Now it's art.
 
 
 ---
+
