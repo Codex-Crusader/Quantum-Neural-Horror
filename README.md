@@ -1,4 +1,4 @@
-# 🧠⚡ QUANTUM NEURAL HORROR
+# QUANTUM NEURAL HORROR
 ## *A compact neuro-evolution sandbox that mutates its own topology and activations while you watch.*
 
 ![img.png](assets/img.png)
@@ -212,15 +212,6 @@ MIT License - Use responsibly.
 This started as a joke. Then it became legitimate ML research. Now it's art.
 
 **Run at your own existential risk.** 🎭🔥☕
-
----
-
-<div align="center">
-
-### ⭐ Star this repo if it gave you an existential crisis ⭐
-
-**Made with** 🧠 **and** ☕ **and** 😱
-</div>
 
 ---
 
