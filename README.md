@@ -2,7 +2,7 @@
 ## *A compact neuro-evolution sandbox that mutates its own topology and activations while you watch.*
 
 ![img.png](assets/img.png)
-> **Written up in full:** [codex-crusader.github.io/projects/quantum-neural-horror/](https://codex-crusader.github.io/projects/quantum-neural-horror/) covers the problem, the architecture, the results and what it deliberately does not do.
+> **Written up in full:** [Neuroevolution in Python: evolving a neural network instead of training it](https://codex-crusader.github.io/writing/neuroevolution/)
 
 ---
 
